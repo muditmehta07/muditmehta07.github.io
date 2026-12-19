@@ -1,7 +1,9 @@
 ---
-title: "Portfolio item number 1"
-excerpt: "Short description of portfolio item number 1<br/><img src='/images/500x300.png'>"
+title: "UR3 Fault Detection"
+excerpt: "Machine-learning pipeline for industrial cobot fault detection using Random Forest, XGBoost, Isolation Forest, VAE, and LSTM models."
+date: 2026-12-01
 collection: portfolio
+permalink: /projects/ur3-fault-detection/
 ---
 
-This is an item in your portfolio. It can be have images or nice text. If you name the file .md, it will be parsed as markdown. If you name the file .html, it will be parsed as HTML. 
+Built a fault-detection pipeline for UR3 cobots using 7,355 labelled sensor records. Compared class-weighted Random Forest and XGBoost with unsupervised Isolation Forest and VAE baselines, plus a forecasting LSTM. Tuned validation thresholds for F2-score and achieved up to 83.2% recall and 64.0% average precision with XGBoost, compared with 6.5% recall for unsupervised models.
